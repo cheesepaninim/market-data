@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T02:48:42Z",
+  "updated_at": "2026-11-23T03:30:24Z",
   "comment": "VIX 35.9, 30 돌파. 위험회피 모드.",
   "matched_rule": "vix_extreme",
   "indicators": [
@@ -23,15 +23,15 @@
     },
     {
       "name": "DXY",
-      "value": "103.8",
-      "delta": "-0.09%",
+      "value": "103.7",
+      "delta": "-0.07%",
       "direction": "down"
     },
     {
       "name": "USD/JPY",
-      "value": "159.71",
-      "delta": "+0.20%",
-      "direction": "up"
+      "value": "158.93",
+      "delta": "-0.48%",
+      "direction": "down"
     },
     {
       "name": "10Y",
@@ -41,20 +41,20 @@
     },
     {
       "name": "Gold",
-      "value": "3,515",
-      "delta": "-4.62%",
-      "direction": "down"
-    },
-    {
-      "name": "WTI",
-      "value": "83.98",
-      "delta": "+0.93%",
+      "value": "3,604",
+      "delta": "+2.53%",
       "direction": "up"
     },
     {
+      "name": "WTI",
+      "value": "83.24",
+      "delta": "-0.88%",
+      "direction": "down"
+    },
+    {
       "name": "BTC",
-      "value": "59,386",
-      "delta": "+1.00%",
+      "value": "61,337",
+      "delta": "+2.07%",
       "direction": "up"
     }
   ]
