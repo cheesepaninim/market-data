@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-11-24T06:44:28Z",
+  "comment": "S&P +4.73%. 큰 매수 압력.",
+  "matched_rule": "sp_jump",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,237",
+      "delta": "+4.73%",
+      "direction": "up"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,090",
+      "delta": "+6.51%",
+      "direction": "up"
+    },
+    {
+      "name": "VIX",
+      "value": "26.6",
+      "delta": "-25.8%",
+      "direction": "down"
+    },
+    {
+      "name": "DXY",
+      "value": "104.3",
+      "delta": "-0.03%",
+      "direction": "flat"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "159.30",
+      "delta": "+0.23%",
+      "direction": "up"
+    },
+    {
+      "name": "10Y",
+      "value": "4.92%",
+      "delta": "+1bp",
+      "direction": "up"
+    },
+    {
+      "name": "Gold",
+      "value": "3,621",
+      "delta": "-0.84%",
+      "direction": "down"
+    },
+    {
+      "name": "WTI",
+      "value": "79.75",
+      "delta": "-0.52%",
+      "direction": "down"
+    },
+    {
+      "name": "BTC",
+      "value": "60,412",
+      "delta": "-1.23%",
+      "direction": "down"
+    }
+  ]
+}
