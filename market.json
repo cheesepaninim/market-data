@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-11-24T06:44:28Z",
-  "comment": "S&P +4.73%. 큰 매수 압력.",
-  "matched_rule": "sp_jump",
+  "updated_at": "2026-11-25T05:13:20Z",
+  "comment": "빅테크 단독 약세(나스닥 vs S&P 디커플링).",
+  "matched_rule": "tech_decouple",
   "indicators": [
     {
       "name": "S&P 500",
-      "value": "7,237",
-      "delta": "+4.73%",
-      "direction": "up"
+      "value": "7,201",
+      "delta": "-0.50%",
+      "direction": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "24,090",
-      "delta": "+6.51%",
-      "direction": "up"
+      "value": "23,734",
+      "delta": "-1.48%",
+      "direction": "down"
     },
     {
       "name": "VIX",
-      "value": "26.6",
-      "delta": "-25.8%",
+      "value": "26.4",
+      "delta": "-1.0%",
       "direction": "down"
     },
     {
       "name": "DXY",
-      "value": "104.3",
-      "delta": "-0.03%",
-      "direction": "flat"
+      "value": "104.0",
+      "delta": "+0.18%",
+      "direction": "up"
     },
     {
       "name": "USD/JPY",
-      "value": "159.30",
+      "value": "159.38",
       "delta": "+0.23%",
       "direction": "up"
     },
     {
       "name": "10Y",
-      "value": "4.92%",
-      "delta": "+1bp",
-      "direction": "up"
+      "value": "4.90%",
+      "delta": "-1bp",
+      "direction": "down"
     },
     {
       "name": "Gold",
-      "value": "3,621",
-      "delta": "-0.84%",
+      "value": "3,546",
+      "delta": "-0.46%",
       "direction": "down"
     },
     {
       "name": "WTI",
-      "value": "79.75",
-      "delta": "-0.52%",
+      "value": "80.69",
+      "delta": "-1.66%",
       "direction": "down"
     },
     {
       "name": "BTC",
-      "value": "60,412",
-      "delta": "-1.23%",
+      "value": "59,036",
+      "delta": "-3.55%",
       "direction": "down"
     }
   ]
