@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-11-27T04:46:41Z",
+  "comment": "금↑ 금리↓. 안전자산 쏠림.",
+  "matched_rule": "safe_haven",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,183",
+      "delta": "-0.25%",
+      "direction": "down"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "23,586",
+      "delta": "-0.62%",
+      "direction": "down"
+    },
+    {
+      "name": "VIX",
+      "value": "26.8",
+      "delta": "-5.3%",
+      "direction": "down"
+    },
+    {
+      "name": "DXY",
+      "value": "103.7",
+      "delta": "+0.07%",
+      "direction": "up"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "159.25",
+      "delta": "+0.02%",
+      "direction": "flat"
+    },
+    {
+      "name": "10Y",
+      "value": "4.85%",
+      "delta": "-6bp",
+      "direction": "down"
+    },
+    {
+      "name": "Gold",
+      "value": "3,661",
+      "delta": "+3.54%",
+      "direction": "up"
+    },
+    {
+      "name": "WTI",
+      "value": "85.80",
+      "delta": "+2.53%",
+      "direction": "up"
+    },
+    {
+      "name": "BTC",
+      "value": "61,432",
+      "delta": "+1.75%",
+      "direction": "up"
+    }
+  ]
+}

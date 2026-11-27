@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-26T04:42:01Z",
+  "updated_at": "2026-11-27T04:46:41Z",
   "comment": "금↑ 금리↓. 안전자산 쏠림.",
   "matched_rule": "safe_haven",
   "indicators": [
     {
       "name": "S&P 500",
-      "value": "—",
-      "delta": "—",
-      "direction": "flat"
+      "value": "7,183",
+      "delta": "-0.25%",
+      "direction": "down"
     },
     {
       "name": "Nasdaq",
@@ -17,21 +17,21 @@
     },
     {
       "name": "VIX",
-      "value": "28.3",
-      "delta": "+7.3%",
-      "direction": "up"
+      "value": "26.8",
+      "delta": "-5.3%",
+      "direction": "down"
     },
     {
       "name": "DXY",
-      "value": "103.8",
-      "delta": "-0.01%",
-      "direction": "flat"
+      "value": "103.7",
+      "delta": "+0.07%",
+      "direction": "up"
     },
     {
       "name": "USD/JPY",
-      "value": "159.11",
-      "delta": "-0.10%",
-      "direction": "down"
+      "value": "159.25",
+      "delta": "+0.02%",
+      "direction": "flat"
     },
     {
       "name": "10Y",
@@ -41,20 +41,20 @@
     },
     {
       "name": "Gold",
-      "value": "3,618",
-      "delta": "+1.56%",
+      "value": "3,661",
+      "delta": "+3.54%",
       "direction": "up"
     },
     {
       "name": "WTI",
-      "value": "84.39",
-      "delta": "+2.85%",
+      "value": "85.80",
+      "delta": "+2.53%",
       "direction": "up"
     },
     {
       "name": "BTC",
-      "value": "61,016",
-      "delta": "+2.12%",
+      "value": "61,432",
+      "delta": "+1.75%",
       "direction": "up"
     }
   ]
