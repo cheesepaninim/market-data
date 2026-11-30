@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:28:28Z",
+  "updated_at": "2026-11-30T03:56:35Z",
   "comment": "10Y 4.94%. 금리 부담 구간.",
   "matched_rule": "yield_hot",
   "indicators": [
@@ -23,8 +23,8 @@
     },
     {
       "name": "DXY",
-      "value": "104.0",
-      "delta": "+0.33%",
+      "value": "104.2",
+      "delta": "+0.16%",
       "direction": "up"
     },
     {
@@ -41,21 +41,21 @@
     },
     {
       "name": "Gold",
-      "value": "3,640",
-      "delta": "+2.94%",
+      "value": "3,692",
+      "delta": "+1.45%",
       "direction": "up"
     },
     {
       "name": "WTI",
-      "value": "83.08",
-      "delta": "-0.72%",
-      "direction": "down"
+      "value": "84.10",
+      "delta": "+1.23%",
+      "direction": "up"
     },
     {
       "name": "BTC",
-      "value": "59,295",
-      "delta": "-0.95%",
-      "direction": "down"
+      "value": "60,402",
+      "delta": "+1.82%",
+      "direction": "up"
     }
   ]
 }
