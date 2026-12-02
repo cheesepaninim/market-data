@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-12-02T17:59:25Z",
+  "comment": "USD/JPY +0.79%. 엔 약세 가속, risk-off.",
+  "matched_rule": "jpy_spike",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,423",
+      "delta": "+0.25%",
+      "direction": "up"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,754",
+      "delta": "-0.19%",
+      "direction": "down"
+    },
+    {
+      "name": "VIX",
+      "value": "18.4",
+      "delta": "-4.5%",
+      "direction": "down"
+    },
+    {
+      "name": "DXY",
+      "value": "104.8",
+      "delta": "+0.10%",
+      "direction": "up"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "160.86",
+      "delta": "+0.79%",
+      "direction": "up"
+    },
+    {
+      "name": "10Y",
+      "value": "5.07%",
+      "delta": "+1bp",
+      "direction": "up"
+    },
+    {
+      "name": "Gold",
+      "value": "3,676",
+      "delta": "+1.33%",
+      "direction": "up"
+    },
+    {
+      "name": "WTI",
+      "value": "86.90",
+      "delta": "+0.57%",
+      "direction": "up"
+    },
+    {
+      "name": "BTC",
+      "value": "59,520",
+      "delta": "-0.17%",
+      "direction": "down"
+    }
+  ]
+}
