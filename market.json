@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-02T17:59:25Z",
-  "comment": "USD/JPY +0.79%. 엔 약세 가속, risk-off.",
-  "matched_rule": "jpy_spike",
+  "updated_at": "2026-12-03T21:58:24Z",
+  "comment": "BTC -8.9%. 위험심리 극단.",
+  "matched_rule": "btc_drop",
   "indicators": [
     {
       "name": "S&P 500",
-      "value": "7,423",
-      "delta": "+0.25%",
+      "value": "7,406",
+      "delta": "+0.06%",
       "direction": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "24,754",
-      "delta": "-0.19%",
-      "direction": "down"
+      "value": "24,773",
+      "delta": "+0.34%",
+      "direction": "up"
     },
     {
       "name": "VIX",
-      "value": "18.4",
-      "delta": "-4.5%",
-      "direction": "down"
+      "value": "18.5",
+      "delta": "+0.4%",
+      "direction": "up"
     },
     {
       "name": "DXY",
-      "value": "104.8",
-      "delta": "+0.10%",
+      "value": "105.1",
+      "delta": "+0.21%",
       "direction": "up"
     },
     {
       "name": "USD/JPY",
       "value": "160.86",
-      "delta": "+0.79%",
+      "delta": "+0.09%",
       "direction": "up"
     },
     {
       "name": "10Y",
-      "value": "5.07%",
-      "delta": "+1bp",
-      "direction": "up"
+      "value": "5.08%",
+      "delta": "-0bp",
+      "direction": "flat"
     },
     {
       "name": "Gold",
-      "value": "3,676",
-      "delta": "+1.33%",
+      "value": "3,757",
+      "delta": "+2.12%",
       "direction": "up"
     },
     {
       "name": "WTI",
-      "value": "86.90",
-      "delta": "+0.57%",
-      "direction": "up"
+      "value": "84.36",
+      "delta": "-3.02%",
+      "direction": "down"
     },
     {
       "name": "BTC",
-      "value": "59,520",
-      "delta": "-0.17%",
+      "value": "53,633",
+      "delta": "-8.89%",
       "direction": "down"
     }
   ]
