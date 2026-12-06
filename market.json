@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T04:03:23Z",
-  "comment": "BTC -16.5%. 위험심리 극단.",
-  "matched_rule": "btc_drop",
+  "updated_at": "2026-12-06T03:41:08Z",
+  "comment": "빅테크 단독 약세(나스닥 vs S&P 디커플링).",
+  "matched_rule": "tech_decouple",
   "indicators": [
     {
       "name": "S&P 500",
@@ -24,7 +24,7 @@
     {
       "name": "DXY",
       "value": "104.9",
-      "delta": "-0.09%",
+      "delta": "-0.13%",
       "direction": "down"
     },
     {
@@ -41,20 +41,20 @@
     },
     {
       "name": "Gold",
-      "value": "3,820",
-      "delta": "+1.30%",
+      "value": "3,783",
+      "delta": "+0.33%",
       "direction": "up"
     },
     {
       "name": "WTI",
-      "value": "83.07",
-      "delta": "-1.53%",
+      "value": "83.15",
+      "delta": "-1.43%",
       "direction": "down"
     },
     {
       "name": "BTC",
-      "value": "44,046",
-      "delta": "-16.52%",
+      "value": "44,251",
+      "delta": "-2.44%",
       "direction": "down"
     }
   ]
