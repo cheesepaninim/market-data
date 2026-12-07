@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-12-07T03:59:34Z",
+  "comment": "빅테크 단독 약세(나스닥 vs S&P 디커플링).",
+  "matched_rule": "tech_decouple",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,297",
+      "delta": "-1.47%",
+      "direction": "down"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,187",
+      "delta": "-2.37%",
+      "direction": "down"
+    },
+    {
+      "name": "VIX",
+      "value": "21.7",
+      "delta": "+17.4%",
+      "direction": "up"
+    },
+    {
+      "name": "DXY",
+      "value": "105.0",
+      "delta": "+0.11%",
+      "direction": "up"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "160.91",
+      "delta": "-0.01%",
+      "direction": "flat"
+    },
+    {
+      "name": "10Y",
+      "value": "5.02%",
+      "delta": "-5bp",
+      "direction": "down"
+    },
+    {
+      "name": "Gold",
+      "value": "3,793",
+      "delta": "+0.27%",
+      "direction": "up"
+    },
+    {
+      "name": "WTI",
+      "value": "84.29",
+      "delta": "+1.37%",
+      "direction": "up"
+    },
+    {
+      "name": "BTC",
+      "value": "47,151",
+      "delta": "+9.61%",
+      "direction": "up"
+    }
+  ]
+}
