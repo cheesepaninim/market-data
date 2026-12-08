@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-07T03:59:34Z",
-  "comment": "빅테크 단독 약세(나스닥 vs S&P 디커플링).",
-  "matched_rule": "tech_decouple",
+  "updated_at": "2026-12-08T08:00:26Z",
+  "comment": "10Y 5.00%. 금리 부담 구간.",
+  "matched_rule": "yield_hot",
   "indicators": [
     {
       "name": "S&P 500",
-      "value": "7,297",
-      "delta": "-1.47%",
+      "value": "7,223",
+      "delta": "-1.02%",
       "direction": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "24,187",
-      "delta": "-2.37%",
+      "value": "23,826",
+      "delta": "-1.49%",
       "direction": "down"
     },
     {
       "name": "VIX",
-      "value": "21.7",
-      "delta": "+17.4%",
+      "value": "23.3",
+      "delta": "+7.3%",
       "direction": "up"
     },
     {
       "name": "DXY",
-      "value": "105.0",
-      "delta": "+0.11%",
+      "value": "104.7",
+      "delta": "+0.06%",
       "direction": "up"
     },
     {
       "name": "USD/JPY",
-      "value": "160.91",
-      "delta": "-0.01%",
-      "direction": "flat"
+      "value": "160.53",
+      "delta": "-0.13%",
+      "direction": "down"
     },
     {
       "name": "10Y",
-      "value": "5.02%",
-      "delta": "-5bp",
+      "value": "5.00%",
+      "delta": "-2bp",
       "direction": "down"
     },
     {
       "name": "Gold",
-      "value": "3,793",
-      "delta": "+0.27%",
+      "value": "3,801",
+      "delta": "+0.43%",
       "direction": "up"
     },
     {
       "name": "WTI",
-      "value": "84.29",
-      "delta": "+1.37%",
+      "value": "81.88",
+      "delta": "+0.36%",
       "direction": "up"
     },
     {
       "name": "BTC",
-      "value": "47,151",
-      "delta": "+9.61%",
+      "value": "47,593",
+      "delta": "+0.40%",
       "direction": "up"
     }
   ]
