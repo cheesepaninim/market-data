@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-09T07:27:29Z",
-  "comment": "10Y 5.00%. 금리 부담 구간.",
-  "matched_rule": "yield_hot",
+  "updated_at": "2026-12-10T11:03:45Z",
+  "comment": "BTC -5.1%. 위험심리 극단.",
+  "matched_rule": "btc_drop",
   "indicators": [
     {
       "name": "S&P 500",
-      "value": "7,257",
-      "delta": "+0.48%",
-      "direction": "up"
+      "value": "7,258",
+      "delta": "+0.01%",
+      "direction": "flat"
     },
     {
       "name": "Nasdaq",
-      "value": "24,026",
-      "delta": "+0.84%",
+      "value": "24,063",
+      "delta": "+0.16%",
       "direction": "up"
     },
     {
       "name": "VIX",
-      "value": "21.8",
-      "delta": "-6.1%",
-      "direction": "down"
+      "value": "21.5",
+      "delta": "+3.7%",
+      "direction": "up"
     },
     {
       "name": "DXY",
       "value": "104.8",
-      "delta": "+0.08%",
+      "delta": "+0.12%",
       "direction": "up"
     },
     {
       "name": "USD/JPY",
-      "value": "161.30",
-      "delta": "+0.60%",
+      "value": "161.15",
+      "delta": "+0.26%",
       "direction": "up"
     },
     {
       "name": "10Y",
-      "value": "5.00%",
-      "delta": "+0bp",
-      "direction": "flat"
+      "value": "4.94%",
+      "delta": "-7bp",
+      "direction": "down"
     },
     {
       "name": "Gold",
-      "value": "3,782",
-      "delta": "-0.41%",
+      "value": "3,799",
+      "delta": "-0.08%",
       "direction": "down"
     },
     {
       "name": "WTI",
-      "value": "82.45",
-      "delta": "+0.19%",
+      "value": "82.15",
+      "delta": "+0.17%",
       "direction": "up"
     },
     {
       "name": "BTC",
-      "value": "48,130",
-      "delta": "+1.76%",
-      "direction": "up"
+      "value": "47,851",
+      "delta": "-5.09%",
+      "direction": "down"
     }
   ]
 }

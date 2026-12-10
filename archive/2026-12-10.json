@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-12-10T11:03:45Z",
+  "comment": "BTC -5.1%. 위험심리 극단.",
+  "matched_rule": "btc_drop",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,258",
+      "delta": "+0.01%",
+      "direction": "flat"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,063",
+      "delta": "+0.16%",
+      "direction": "up"
+    },
+    {
+      "name": "VIX",
+      "value": "21.5",
+      "delta": "+3.7%",
+      "direction": "up"
+    },
+    {
+      "name": "DXY",
+      "value": "104.8",
+      "delta": "+0.12%",
+      "direction": "up"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "161.15",
+      "delta": "+0.26%",
+      "direction": "up"
+    },
+    {
+      "name": "10Y",
+      "value": "4.94%",
+      "delta": "-7bp",
+      "direction": "down"
+    },
+    {
+      "name": "Gold",
+      "value": "3,799",
+      "delta": "-0.08%",
+      "direction": "down"
+    },
+    {
+      "name": "WTI",
+      "value": "82.15",
+      "delta": "+0.17%",
+      "direction": "up"
+    },
+    {
+      "name": "BTC",
+      "value": "47,851",
+      "delta": "-5.09%",
+      "direction": "down"
+    }
+  ]
+}
