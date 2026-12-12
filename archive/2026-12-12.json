@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-12-12T12:08:16Z",
+  "comment": "WTI -5.8%. 원자재 충격.",
+  "matched_rule": "wti_shock",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,066",
+      "delta": "+0.28%",
+      "direction": "up"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "23,588",
+      "delta": "+1.09%",
+      "direction": "up"
+    },
+    {
+      "name": "VIX",
+      "value": "23.2",
+      "delta": "-11.4%",
+      "direction": "down"
+    },
+    {
+      "name": "DXY",
+      "value": "105.5",
+      "delta": "-0.15%",
+      "direction": "down"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "161.56",
+      "delta": "+0.29%",
+      "direction": "up"
+    },
+    {
+      "name": "10Y",
+      "value": "4.88%",
+      "delta": "-5bp",
+      "direction": "down"
+    },
+    {
+      "name": "Gold",
+      "value": "3,744",
+      "delta": "-0.06%",
+      "direction": "down"
+    },
+    {
+      "name": "WTI",
+      "value": "77.20",
+      "delta": "-5.75%",
+      "direction": "down"
+    },
+    {
+      "name": "BTC",
+      "value": "47,664",
+      "delta": "+1.56%",
+      "direction": "up"
+    }
+  ]
+}
