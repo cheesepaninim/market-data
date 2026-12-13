@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:08:16Z",
+  "updated_at": "2026-12-13T09:53:48Z",
   "comment": "WTI -5.8%. 원자재 충격.",
   "matched_rule": "wti_shock",
   "indicators": [
@@ -53,8 +53,8 @@
     },
     {
       "name": "BTC",
-      "value": "47,664",
-      "delta": "+1.56%",
+      "value": "48,248",
+      "delta": "+1.36%",
       "direction": "up"
     }
   ]
