@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-14T10:27:59Z",
-  "comment": "10Y 4.88%. 금리 부담 구간.",
+  "updated_at": "2026-12-15T16:23:29Z",
+  "comment": "10Y 4.86%. 금리 부담 구간.",
   "matched_rule": "yield_hot",
   "indicators": [
     {
       "name": "S&P 500",
-      "value": "7,066",
-      "delta": "+0.28%",
-      "direction": "up"
+      "value": "—",
+      "delta": "—",
+      "direction": "flat"
     },
     {
       "name": "Nasdaq",
-      "value": "23,588",
-      "delta": "+1.09%",
+      "value": "23,419",
+      "delta": "+0.47%",
       "direction": "up"
     },
     {
       "name": "VIX",
-      "value": "23.1",
-      "delta": "-0.5%",
-      "direction": "down"
-    },
-    {
-      "name": "DXY",
-      "value": "105.8",
-      "delta": "+0.23%",
+      "value": "24.7",
+      "delta": "+0.5%",
       "direction": "up"
     },
     {
+      "name": "DXY",
+      "value": "105.9",
+      "delta": "-0.02%",
+      "direction": "flat"
+    },
+    {
       "name": "USD/JPY",
-      "value": "161.89",
-      "delta": "+0.20%",
+      "value": "161.93",
+      "delta": "+0.32%",
       "direction": "up"
     },
     {
       "name": "10Y",
-      "value": "4.88%",
-      "delta": "-5bp",
-      "direction": "down"
-    },
-    {
-      "name": "Gold",
-      "value": "3,708",
-      "delta": "-0.96%",
-      "direction": "down"
-    },
-    {
-      "name": "WTI",
-      "value": "78.43",
-      "delta": "+1.59%",
+      "value": "4.86%",
+      "delta": "+0bp",
       "direction": "up"
     },
     {
+      "name": "Gold",
+      "value": "3,718",
+      "delta": "+0.77%",
+      "direction": "up"
+    },
+    {
+      "name": "WTI",
+      "value": "76.25",
+      "delta": "-1.64%",
+      "direction": "down"
+    },
+    {
       "name": "BTC",
-      "value": "46,850",
-      "delta": "-1.55%",
+      "value": "45,129",
+      "delta": "-1.24%",
       "direction": "down"
     }
   ]
