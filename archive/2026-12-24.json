@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-12-24T03:00:18Z",
+  "comment": "10Y 5.03%. 금리 부담 구간.",
+  "matched_rule": "yield_hot",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,378",
+      "delta": "+0.82%",
+      "direction": "up"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "25,029",
+      "delta": "+1.14%",
+      "direction": "up"
+    },
+    {
+      "name": "VIX",
+      "value": "15.7",
+      "delta": "-9.6%",
+      "direction": "down"
+    },
+    {
+      "name": "DXY",
+      "value": "106.2",
+      "delta": "+0.12%",
+      "direction": "up"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "161.75",
+      "delta": "+0.09%",
+      "direction": "up"
+    },
+    {
+      "name": "10Y",
+      "value": "5.03%",
+      "delta": "+2bp",
+      "direction": "up"
+    },
+    {
+      "name": "Gold",
+      "value": "3,647",
+      "delta": "+1.11%",
+      "direction": "up"
+    },
+    {
+      "name": "WTI",
+      "value": "81.11",
+      "delta": "-3.83%",
+      "direction": "down"
+    },
+    {
+      "name": "BTC",
+      "value": "47,097",
+      "delta": "-1.85%",
+      "direction": "down"
+    }
+  ]
+}
