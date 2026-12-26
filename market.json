@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T02:53:41Z",
-  "comment": "10Y 5.03%. 금리 부담 구간.",
-  "matched_rule": "yield_hot",
+  "updated_at": "2026-12-26T02:45:38Z",
+  "comment": "큰 이벤트 없이 잠잠한 하루.",
+  "matched_rule": "default",
   "indicators": [
     {
       "name": "S&P 500",
@@ -29,14 +29,14 @@
     },
     {
       "name": "USD/JPY",
-      "value": "161.88",
-      "delta": "+0.04%",
-      "direction": "flat"
+      "value": "161.81",
+      "delta": "+0.12%",
+      "direction": "up"
     },
     {
       "name": "10Y",
-      "value": "5.03%",
-      "delta": "+0bp",
+      "value": "—",
+      "delta": "—",
       "direction": "flat"
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "name": "BTC",
-      "value": "49,349",
-      "delta": "+5.00%",
+      "value": "49,738",
+      "delta": "+1.12%",
       "direction": "up"
     }
   ]

@@ -1,0 +1,61 @@
+{
+  "updated_at": "2026-12-26T02:45:38Z",
+  "comment": "큰 이벤트 없이 잠잠한 하루.",
+  "matched_rule": "default",
+  "indicators": [
+    {
+      "name": "S&P 500",
+      "value": "7,431",
+      "delta": "+0.71%",
+      "direction": "up"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "25,187",
+      "delta": "+0.63%",
+      "direction": "up"
+    },
+    {
+      "name": "VIX",
+      "value": "14.8",
+      "delta": "-5.5%",
+      "direction": "down"
+    },
+    {
+      "name": "DXY",
+      "value": "106.1",
+      "delta": "-0.29%",
+      "direction": "down"
+    },
+    {
+      "name": "USD/JPY",
+      "value": "161.81",
+      "delta": "+0.12%",
+      "direction": "up"
+    },
+    {
+      "name": "10Y",
+      "value": "—",
+      "delta": "—",
+      "direction": "flat"
+    },
+    {
+      "name": "Gold",
+      "value": "3,647",
+      "delta": "+0.78%",
+      "direction": "up"
+    },
+    {
+      "name": "WTI",
+      "value": "80.93",
+      "delta": "-0.44%",
+      "direction": "down"
+    },
+    {
+      "name": "BTC",
+      "value": "49,738",
+      "delta": "+1.12%",
+      "direction": "up"
+    }
+  ]
+}
