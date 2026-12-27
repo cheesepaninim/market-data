@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T02:45:38Z",
-  "comment": "큰 이벤트 없이 잠잠한 하루.",
-  "matched_rule": "default",
+  "updated_at": "2026-12-27T02:15:17Z",
+  "comment": "10Y 5.03%. 금리 부담 구간.",
+  "matched_rule": "yield_hot",
   "indicators": [
     {
       "name": "S&P 500",
@@ -35,8 +35,8 @@
     },
     {
       "name": "10Y",
-      "value": "—",
-      "delta": "—",
+      "value": "5.03%",
+      "delta": "+0bp",
       "direction": "flat"
     },
     {
@@ -53,9 +53,9 @@
     },
     {
       "name": "BTC",
-      "value": "49,738",
-      "delta": "+1.12%",
-      "direction": "up"
+      "value": "49,212",
+      "delta": "-1.29%",
+      "direction": "down"
     }
   ]
 }
